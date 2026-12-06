@@ -1,0 +1,6 @@
+{
+  "appId": "com.paradisio.hillsidehustle",
+  "appName": "Hillside Hustle",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
