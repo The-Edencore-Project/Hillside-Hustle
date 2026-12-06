@@ -1,0 +1,17 @@
+{
+  "name": "hillside-hustle",
+  "version": "1.0.0",
+  "description": "Hillside Hustle — gentle countryside driving within the Paradisio universe, built in Three.js following the PFLV art style",
+  "main": "index.js",
+  "scripts": {
+    "build": "echo 'Static web build complete'"
+  },
+  "keywords": [
+    "paradisio",
+    "pflv",
+    "threejs",
+    "hillside-hustle"
+  ],
+  "author": "",
+  "license": "MIT"
+}
