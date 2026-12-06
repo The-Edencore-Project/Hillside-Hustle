@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Hillside Hustle</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { overflow: hidden; background: #2c241c; font-family: sans-serif; }
+        canvas { display: block; }
+        .ui {
+            position: absolute;
+            bottom: 30px;
+            left: 0;
+            width: 100%;
+            display: flex;
+            justify-content: space-evenly;
+            pointer-events: none;
+        }
+        .btn {
+            pointer-events: auto;
+            width: 90px;
+            height: 90px;
+            border-radius: 50%;
+            border: none;
+            background: #f8d49b;
+            color: #3a2b1c;
+            font-size: 22px;
+            font-weight: bold;
+            opacity: 0.85;
+        }
+    </style>
+</head>
+<body>
+    <div class="ui">
+        <button class="btn" id="brake">BRAKE</button>
+        <button class="btn" id="accelerate">GO</button>
+    </div>
+
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+            "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+        }
+    </script>
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>
